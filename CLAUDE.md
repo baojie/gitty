@@ -277,3 +277,7 @@ Terminal sessions end only in `destroySession` / `destroyTerminals(root)`.
 | `ref/spec/plugins.md` | what a plugin is and is not, the one channel, preferences and settings rows, strings, the `marks` extension point |
 | `ref/spec/semantic-reading.md` | the semantic-reading plugin: the analysers, the reader's two config files, how a mark reaches the document |
 | `ref/spec/lazy-loading.md` | the four chunks, the import invariant, how to add a heavy dependency |
+
+## Versioning
+
+Bug fixes bump the patch version only (0.7.0 → 0.7.1); only new features bump the minor version (0.7.x → 0.8.0). Applies to everything here that carries a version number.

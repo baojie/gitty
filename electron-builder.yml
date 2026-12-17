@@ -42,7 +42,7 @@ linux:
   executableName: gitty
   # A .deb needs a maintainer field. It lives here rather than as an author
   # object in package.json, where the About dialog reads `author` as a string.
-  maintainer: baojie <baojie@gmail.com>
+  maintainer: baojie <1372949+baojie@users.noreply.github.com>
   # Electron derives a Wayland app_id / WM_CLASS from `desktopName` in
   # package.json, and this writes the matching StartupWMClass into the entry —
   # which is what a packaged build has instead of the hand-written
